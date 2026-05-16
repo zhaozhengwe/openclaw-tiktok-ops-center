@@ -1,0 +1,47 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Env / secrets
+.env
+.env.*
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+
+# Outputs / runtime
+outputs/
+logs/
+tmp/
+*.log
+
+# Local backups
+*.bak
+*.bak_*
+*_backup*
+*.tar.gz
+*.zip
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Feishu local runtime config
+config/feishu_table_ids.json
+config/people_table_mapping.json
+
+# Local script backups
+scripts/*.bak*
+scripts/*backup*
+scripts/__pycache__/
